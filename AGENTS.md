@@ -29,6 +29,27 @@ Produktivdaten dürfen nicht für Entwicklung oder Tests verwendet werden.
   Prüfergebnisse untersuchen und Findings veröffentlichen, aber keine Dateien,
   Branches oder Commits verändern und nicht mergen.
 
+## Verbindliches Planformat
+
+Der Plan muss ohne Einleitung und ausschließlich in diesem kompakten Format
+ausgegeben werden:
+
+- Überschrift exakt `## Umsetzungsplan`.
+- Danach 5 bis 8 nummerierte Punkte; keine Aufzählungszeichen und keine
+  Unterpunkte.
+- Jeder Punkt besteht aus genau einem kurzen Satz mit höchstens 160 Zeichen.
+- Die Punkte decken in dieser Reihenfolge Ziel, Umfang und Nicht-Ziele,
+  betroffene Bereiche und Änderungen, Verifikation sowie Risiken oder Blocker
+  ab.
+- Alltagssprache verwenden. Technische Bezeichner nur nennen, wenn sie für die
+  Freigabeentscheidung erforderlich sind.
+- Keine Tabellen, Codeblöcke, Befehlslisten, Dateiaufzählungen, Begründungsblöcke
+  oder Wiederholungen aus dem Issue ausgeben.
+- Letzte Zeile nach der Liste exakt:
+  `Warte auf @codex OK, umsetzen.`
+- Nach dieser letzten Zeile keine weiteren Inhalte ausgeben und auf die
+  Freigabe warten.
+
 ## Umsetzung und Review
 
 - Arbeite nie direkt auf `main`, sondern auf einem eigenen Branch.
