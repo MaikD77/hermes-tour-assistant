@@ -24,6 +24,10 @@ Produktivdaten dürfen nicht für Entwicklung oder Tests verwendet werden.
   Wesentliche Abweichungen erfordern einen neuen Plan und eine neue Freigabe.
 - `@codex Prüfe die Umsetzung.` ist ein reiner Prüfauftrag und keine
   Umsetzungsfreigabe.
+- Ein von GitHub für einen bestehenden Pull Request automatisch gestartetes
+  Codex-Review gilt ebenfalls als reiner Prüfauftrag. Es darf Diff, Regeln und
+  Prüfergebnisse untersuchen und Findings veröffentlichen, aber keine Dateien,
+  Branches oder Commits verändern und nicht mergen.
 
 ## Umsetzung und Review
 
