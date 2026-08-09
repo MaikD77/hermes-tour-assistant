@@ -7,12 +7,16 @@ Produktivdaten dürfen nicht für Entwicklung oder Tests verwendet werden.
 
 ## Planungs- und Freigabegate
 
-- Der Startkommentar `@codex Plan erstellen.` beginnt ausschließlich die
-  Planungsphase. Lies das Issue und die maßgeblichen Repository-Regeln, benenne
-  Unklarheiten und gib einen kurzen Plan mit höchstens zehn übersichtlichen
-  Stichpunkten aus.
-- Der Plan nennt mindestens den vorgesehenen Umfang, betroffene Bereiche,
-  Verifikation sowie erkennbare Risiken oder Blocker.
+- Ein Kommentar, der nach Entfernen umgebender Leerzeichen ausschließlich
+  `@codex` enthält, beginnt die Planungsphase; Groß- und Kleinschreibung der
+  Erwähnung sind gleichwertig. Lies das Issue und die maßgeblichen Regeln, prüfe
+  zuerst die Machbarkeit und gib danach den verbindlich formatierten Plan aus.
+- Ordne die Machbarkeit als `machbar`, `bedingt machbar` oder
+  `nicht machbar` ein. Nenne Bedingungen oder Blocker konkret und erfinde
+  keine fehlenden Zugänge, Daten oder Befugnisse.
+- Bei `nicht machbar` darf `@codex OK, umsetzen.` keine Umsetzung starten.
+  Erst nach Klärung der Blocker muss ein neuer alleinstehender
+  `@codex`-Kommentar einen neuen Plan erzeugen.
 - In der Planungsphase keine Dateien ändern, keinen Branch, Commit oder Pull
   Request erstellen und keine externe Wirkung auslösen. Nach Ausgabe des Plans
   stoppen.
@@ -38,17 +42,21 @@ ausgegeben werden:
 - Danach 5 bis 8 nummerierte Punkte; keine Aufzählungszeichen und keine
   Unterpunkte.
 - Jeder Punkt besteht aus genau einem kurzen Satz mit höchstens 160 Zeichen.
-- Die Punkte decken in dieser Reihenfolge Ziel, Umfang und Nicht-Ziele,
-  betroffene Bereiche und Änderungen, Verifikation sowie Risiken oder Blocker
-  ab.
+- Punkt 1 beginnt exakt mit `Machbarkeit — machbar:`,
+  `Machbarkeit — bedingt machbar:` oder
+  `Machbarkeit — nicht machbar:` und nennt einen kurzen Grund.
+- Die folgenden Punkte decken in dieser Reihenfolge Ziel, Umfang und
+  Nicht-Ziele, betroffene Bereiche und Änderungen, Verifikation sowie Risiken
+  oder Blocker ab.
 - Alltagssprache verwenden. Technische Bezeichner nur nennen, wenn sie für die
   Freigabeentscheidung erforderlich sind.
 - Keine Tabellen, Codeblöcke, Befehlslisten, Dateiaufzählungen, Begründungsblöcke
   oder Wiederholungen aus dem Issue ausgeben.
-- Letzte Zeile nach der Liste exakt:
-  `Warte auf @codex OK, umsetzen.`
-- Nach dieser letzten Zeile keine weiteren Inhalte ausgeben und auf die
-  Freigabe warten.
+- Bei `machbar` oder `bedingt machbar` lautet die letzte Zeile nach der
+  Liste exakt: `Warte auf @codex OK, umsetzen.`
+- Bei `nicht machbar` lautet die letzte Zeile exakt:
+  `Nicht umsetzbar: Blocker zuerst klären.`
+- Nach der jeweiligen letzten Zeile keine weiteren Inhalte ausgeben.
 
 ## Umsetzung und Review
 
