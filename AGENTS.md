@@ -30,13 +30,15 @@ Produktivdaten dürfen nicht für Entwicklung oder Tests verwendet werden.
   hinweisen, dass nur der Repository-Owner die Umsetzung starten darf.
 - Lies zuerst das Issue und die maßgeblichen Regeln, prüfe die Machbarkeit und
   gib den verbindlich formatierten Plan aus.
-- Bei `machbar` oder `bedingt machbar` beginne unmittelbar nach dem Plan mit
-  der Umsetzung. Warte nicht auf eine weitere Freigabe und führe die Arbeit im
+- Nur beim vollständigen `@codex`-Auftrag des Repository-Owners beginne bei
+  `machbar` oder `bedingt machbar` unmittelbar nach dem Plan mit der
+  Umsetzung. Warte nicht auf eine weitere Freigabe und führe die Arbeit im
   selben Auftrag bis zum Pull Request fort.
-- Bei `bedingt machbar` setze alles sicher und innerhalb der vorhandenen
-  Befugnisse Umsetzbare um. Dokumentiere verbleibende Bedingungen im Pull
-  Request. Verhindert eine Bedingung jede sinnvolle oder sichere Umsetzung,
-  lautet die Einstufung `nicht machbar`.
+- In diesem vollständigen Owner-Auftrag setze bei `bedingt machbar` alles
+  sicher und innerhalb der vorhandenen Befugnisse Umsetzbare um. Dokumentiere
+  verbleibende Bedingungen im Pull Request. Bei reiner Planung Bedingungen nur
+  beschreiben und nichts verändern. Verhindert eine Bedingung jede sinnvolle
+  oder sichere Umsetzung, lautet die Einstufung `nicht machbar`.
 - Bei `nicht machbar` keine Dateien, Branches, Commits oder Pull Requests
   erstellen und keine externe Wirkung auslösen. Nenne den konkreten Blocker und
   stoppe.
