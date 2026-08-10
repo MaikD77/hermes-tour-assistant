@@ -26,12 +26,16 @@ Produktivdaten dürfen nicht für Entwicklung oder Tests verwendet werden.
 
 ## Planungs- und Ausführungsgate
 
-- Ein Kommentar des Repository-Owners, der nach Entfernen umgebender
-  Leerzeichen ausschließlich `@codex` enthält, startet den vollständigen
-  Arbeitsablauf; Groß- und Kleinschreibung der Erwähnung sind gleichwertig.
-- Derselbe Kommentar einer anderen Person darf nur Planung und
+- Ein Kommentar des Repository-Owners in einem GitHub-Issue, der nach
+  Entfernen umgebender Leerzeichen ausschließlich `@codex` enthält, startet
+  den vollständigen Arbeitsablauf; Groß- und Kleinschreibung der Erwähnung sind
+  gleichwertig.
+- Derselbe Issue-Kommentar einer anderen Person darf nur Planung und
   Machbarkeitsprüfung auslösen. Danach ohne Änderungen stoppen und darauf
   hinweisen, dass nur der Repository-Owner die Umsetzung starten darf.
+- Ein alleinstehendes `@codex` in einem bereits vorhandenen Pull Request ist
+  ein rein lesender Prüfauftrag für den vorhandenen Diff. Dabei keinen neuen
+  Branch, Commit oder Pull Request erstellen.
 - Lies zuerst das Issue und die maßgeblichen Regeln, prüfe die Machbarkeit und
   gib den verbindlich formatierten Plan aus.
 - Nur beim vollständigen `@codex`-Auftrag des Repository-Owners beginne bei
