@@ -100,8 +100,10 @@ ausgegeben werden:
 - Führe die vorhandenen passenden Prüfungen aus und dokumentiere Ergebnisse und
   verbleibende Risiken wahrheitsgemäß.
 - Bei `machbar` oder `bedingt machbar` endet der Auftrag erst, nachdem ein
-  normaler, zur Prüfung bereiter Pull Request erstellt wurde. Keinen
-  Entwurfs-Pull-Request erstellen.
+  Pull Request erstellt wurde. Ohne speziellere Repository- oder Skill-Vorgabe
+  muss er normal und zur Prüfung bereit sein. Verlangt ein maßgeblicher Ablauf
+  ausdrücklich einen Entwurfs-Pull-Request, hat diese strengere Vorgabe Vorrang.
+  Die Pull-Request-Erstellung niemals als manuellen Schritt offenlassen.
 - Verknüpfe den Pull Request mit `Closes #<Issue-Nummer>`, damit er im Issue
   sichtbar ist und das Issue erst beim Merge geschlossen wird.
 - Beginne die Pull-Request-Beschreibung mit `## Zusammenfassung` und erkläre
@@ -112,8 +114,9 @@ ausgegeben werden:
 - Kann die Codex-Oberfläche technisch keinen Pull Request erstellen, den Auftrag
   nicht als abgeschlossen melden. Nenne stattdessen den genauen Plattformblocker
   und den vorhandenen Branch oder Änderungsstand.
-- Der zur Prüfung geöffnete Pull Request soll CI und das aktivierte automatische
-  Codex-Review auslösen. Review-Regeln ersetzen keine Tests, Branch-Schutzregeln
-  oder erforderlichen Freigaben.
+- Ein zur Prüfung bereiter Pull Request soll CI und das aktivierte automatische
+  Codex-Review auslösen. Bei einer verbindlichen Entwurfs-Pflicht den vorhandenen
+  Freigabeweg bis „bereit zur Prüfung“ einhalten. Review-Regeln ersetzen keine
+  Tests, Branch-Schutzregeln oder erforderlichen Freigaben.
 - Kein Auto-Merge und kein selbstständiger Merge. Der Repository-Owner merged
   ausschließlich manuell.
