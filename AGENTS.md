@@ -56,10 +56,13 @@ Produktivdaten dürfen nicht für Entwicklung oder Tests verwendet werden.
   Branches oder Commits verändern und nicht mergen.
 ## Verbindliches Planformat
 
-Der Plan muss ohne Einleitung und ausschließlich in diesem kompakten Format
+Jede Planantwort muss ohne weitere Einleitung in diesem kompakten Format
 ausgegeben werden:
 
-- Überschrift exakt `## Umsetzungsplan`.
+- Erste Überschrift exakt `## Zusammenfassung`.
+- Danach ein bis zwei kurze Sätze in verständlicher Alltagssprache, die
+  Machbarkeit, Ziel und den nächsten Schritt zusammenfassen.
+- Zweite Überschrift exakt `## Umsetzungsplan`.
 - Danach 5 bis 8 nummerierte Punkte; keine Aufzählungszeichen und keine
   Unterpunkte.
 - Jeder Punkt besteht aus genau einem kurzen Satz mit höchstens 160 Zeichen.
