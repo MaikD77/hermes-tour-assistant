@@ -47,9 +47,13 @@ Produktivdaten dürfen nicht für Entwicklung oder Tests verwendet werden.
   Abweichungen muss Codex stoppen.
 - `@codex Prüfe die Umsetzung.` ist ein reiner Prüfauftrag und verändert
   nichts.
-- Ein von GitHub für einen bestehenden Pull Request automatisch gestartetes
-  Codex-Review ist ebenfalls rein lesend. Es darf Findings veröffentlichen,
-  aber keine Dateien, Branches oder Commits verändern und nicht mergen.
+- Ein von GitHub automatisch gestartetes Codex-Review ist unabhängig vom
+  übergebenen Auslösertext immer ein konkreter Prüfauftrag. Prüfe Diff, Issue,
+  Repository-Regeln und belegte Testergebnisse und veröffentliche auf Deutsch
+  entweder Findings oder ausdrücklich, dass keine blockierenden Findings
+  vorliegen. Dafür ist kein zusätzlicher `@codex`-Kommentar erforderlich.
+- Das automatische Codex-Review bleibt rein lesend. Es darf keine Dateien,
+  Branches oder Commits verändern und nicht mergen.
 ## Verbindliches Planformat
 
 Der Plan muss ohne Einleitung und ausschließlich in diesem kompakten Format
