@@ -5,10 +5,14 @@
 - Alle Planungen, Rückmeldungen, Statusmeldungen, Issue- und
   Pull-Request-Texte, Review-Ergebnisse, Commit-Nachrichten und neuen
   Code-Kommentare müssen auf Deutsch sein.
-- Jede Rückmeldung beginnt mit einer kurzen Zusammenfassung in verständlicher
-  Alltagssprache.
-- Technische Einzelheiten dürfen danach unter der Überschrift
-  `## Technische Einzelheiten` folgen. Auch sie müssen auf Deutsch sein.
+- Jede Rückmeldung außer einem automatisch gestarteten GitHub-Codex-Review
+  beginnt mit einer kurzen Zusammenfassung in verständlicher Alltagssprache.
+- Automatische GitHub-Codex-Reviews müssen dem technisch vorgegebenen
+  strukturierten Review-Format folgen und benötigen keine vorgeschaltete
+  Zusammenfassung. Von Codex verfasste Finding-Texte bleiben Deutsch.
+- Technische Einzelheiten dürfen bei normalen Rückmeldungen danach unter der
+  Überschrift `## Technische Einzelheiten` folgen. Auch sie müssen auf
+  Deutsch sein.
 - Unvermeidbare Befehle, Dateinamen, API-Namen und feststehende technische
   Bezeichner dürfen Englisch bleiben, müssen bei Bedarf aber kurz auf Deutsch
   erklärt werden.
