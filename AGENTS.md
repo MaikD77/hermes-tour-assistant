@@ -88,13 +88,17 @@ ausgegeben werden:
   Einordnung erforderlich sind.
 - Keine Tabellen, Codeblöcke, Befehlslisten, Dateiaufzählungen,
   Begründungsblöcke oder Wiederholungen aus dem Issue ausgeben.
-- Beim vollständigen `@codex`-Auftrag lautet die letzte Zeile bei `machbar`
-  exakt: `Die Umsetzung beginnt jetzt.`
-- Beim vollständigen `@codex`-Auftrag lautet die letzte Zeile bei
-  `bedingt machbar` exakt:
+- Beim vollständigen `@codex`-Auftrag des Repository-Owners lautet die
+  letzte Zeile bei `machbar` exakt: `Die Umsetzung beginnt jetzt.`
+- Beim vollständigen `@codex`-Auftrag des Repository-Owners lautet die
+  letzte Zeile bei `bedingt machbar` exakt:
   `Die Umsetzung beginnt jetzt; offene Bedingungen werden im Pull Request dokumentiert.`
+- Beim alleinstehenden `@codex`-Kommentar einer anderen Person lautet die
+  letzte Zeile bei `machbar` oder `bedingt machbar` exakt:
+  `Plan erstellt: Nur der Repository-Owner darf die Umsetzung starten.`
 - Beim Auftrag `@codex nur planen` lautet die letzte Zeile bei `machbar`
-  oder `bedingt machbar` exakt: `Warte auf @codex OK, umsetzen.`
+  oder `bedingt machbar` exakt:
+  `Warte auf den Repository-Owner: @codex OK, umsetzen.`
 - Bei `nicht machbar` lautet die letzte Zeile exakt:
   `Nicht umsetzbar: Blocker zuerst klären.`
 - Nach der jeweiligen letzten Zeile keine weiteren Planinhalte ausgeben.
