@@ -51,9 +51,13 @@ Produktivdaten dürfen nicht für Entwicklung oder Tests verwendet werden.
   nichts.
 - Ein von GitHub automatisch gestartetes Codex-Review ist unabhängig vom
   übergebenen Auslösertext immer ein konkreter Prüfauftrag. Prüfe Diff, Issue,
-  Repository-Regeln und belegte Testergebnisse und veröffentliche auf Deutsch
-  entweder Findings oder ausdrücklich, dass keine blockierenden Findings
-  vorliegen. Dafür ist kein zusätzlicher `@codex`-Kommentar erforderlich.
+  Repository-Regeln und belegte Testergebnisse. Von Codex verfasste Findings
+  müssen auf Deutsch sein. Dafür ist kein zusätzlicher `@codex`-Kommentar
+  erforderlich.
+- Liegen keine Findings vor, verwende das vom Review-Transport vorgesehene
+  befundfreie Standardsignal; ein zusätzlicher Freitext ist nicht erforderlich.
+  Technisch fest vorgegebene GitHub-Überschriften, Reaktionen, Transportfelder
+  und Systemtexte sind von der Sprachvorgabe ausgenommen.
 - Das automatische Codex-Review bleibt rein lesend. Es darf keine Dateien,
   Branches oder Commits verändern und nicht mergen.
 ## Verbindliches Planformat
