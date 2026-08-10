@@ -50,12 +50,13 @@ Produktivdaten dürfen nicht für Entwicklung oder Tests verwendet werden.
 - Bei `nicht machbar` keine Dateien, Branches, Commits oder Pull Requests
   erstellen und keine externe Wirkung auslösen. Nenne den konkreten Blocker und
   stoppe.
-- `@codex nur planen` startet ausschließlich Planung und Machbarkeitsprüfung.
-  Danach stoppen und auf `@codex OK, umsetzen.` warten.
-- Nur `@codex OK, umsetzen.` vom Repository-Owner gibt den
-  unmittelbar davor mit `@codex nur planen` erzeugten Plan frei. Kommentare
-  anderer Personen sind keine Freigabe. Die Freigabe gilt nur für den
-  unveränderten Issue-Umfang.
+- `@codex nur planen` startet ausschließlich in einem GitHub-Issue Planung
+  und Machbarkeitsprüfung. Danach stoppen und auf
+  `@codex OK, umsetzen.` warten.
+- Nur `@codex OK, umsetzen.` vom Repository-Owner im selben GitHub-Issue gibt
+  den unmittelbar davor dort mit `@codex nur planen` erzeugten Plan frei.
+  Kommentare anderer Personen oder Kommentare in einem Pull Request sind keine
+  Freigabe. Die Freigabe gilt nur für den unveränderten Issue-Umfang.
 - Ein als `nicht machbar` eingestufter Plan kann niemals freigegeben werden.
   Nach Klärung der Blocker muss ein neuer Plan erzeugt werden.
 - Wesentliche Abweichungen vom ausgegebenen Plan oder Issue-Umfang erfordern
