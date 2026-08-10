@@ -1,38 +1,55 @@
 # Codex-Arbeitsregeln
 
+## Sprache und Verständlichkeit
+
+- Alle Planungen, Rückmeldungen, Statusmeldungen, Issue- und
+  Pull-Request-Texte, Review-Ergebnisse, Commit-Nachrichten und neuen
+  Code-Kommentare müssen auf Deutsch sein.
+- Jede Rückmeldung beginnt mit einer kurzen Zusammenfassung in verständlicher
+  Alltagssprache.
+- Technische Einzelheiten dürfen danach unter der Überschrift
+  `## Technische Einzelheiten` folgen. Auch sie müssen auf Deutsch sein.
+- Unvermeidbare Befehle, Dateinamen, API-Namen und feststehende technische
+  Bezeichner dürfen Englisch bleiben, müssen bei Bedarf aber kurz auf Deutsch
+  erklärt werden.
+- Keine englischen Standardsätze oder gemischten Statusmeldungen verwenden,
+  wenn eine verständliche deutsche Formulierung möglich ist.
+
 Diese Regeln gelten für das gesamte Repository. Das Issue sowie die
 projektspezifischen Vorgaben in `README.md`, `INSTALLATION.md` und
 `SECURITY.md` sind maßgeblich. Reale Standort-, Provider- und
 Produktivdaten dürfen nicht für Entwicklung oder Tests verwendet werden.
 
-## Planungs- und Freigabegate
+## Planungs- und Ausführungsgate
 
 - Ein Kommentar, der nach Entfernen umgebender Leerzeichen ausschließlich
-  `@codex` enthält, beginnt die Planungsphase; Groß- und Kleinschreibung der
-  Erwähnung sind gleichwertig. Lies das Issue und die maßgeblichen Regeln, prüfe
-  zuerst die Machbarkeit und gib danach den verbindlich formatierten Plan aus.
-- Ordne die Machbarkeit als `machbar`, `bedingt machbar` oder
-  `nicht machbar` ein. Nenne Bedingungen oder Blocker konkret und erfinde
-  keine fehlenden Zugänge, Daten oder Befugnisse.
-- Bei `nicht machbar` darf `@codex OK, umsetzen.` keine Umsetzung starten.
-  Erst nach Klärung der Blocker muss ein neuer alleinstehender
-  `@codex`-Kommentar einen neuen Plan erzeugen.
-- In der Planungsphase keine Dateien ändern, keinen Branch, Commit oder Pull
-  Request erstellen und keine externe Wirkung auslösen. Nach Ausgabe des Plans
-  stoppen.
-- Erst der ausdrückliche Folgekommentar des Repository-Owners
-  `@codex OK, umsetzen.` gibt den unmittelbar davor veröffentlichten Plan frei.
-  Reaktionen, Labels oder anders formulierte Kommentare gelten nicht als
-  Freigabe.
-- Die Freigabe gilt nur für den letzten Plan und unveränderten Issue-Umfang.
-  Wesentliche Abweichungen erfordern einen neuen Plan und eine neue Freigabe.
-- `@codex Prüfe die Umsetzung.` ist ein reiner Prüfauftrag und keine
-  Umsetzungsfreigabe.
+  `@codex` enthält, startet den vollständigen Arbeitsablauf; Groß- und
+  Kleinschreibung der Erwähnung sind gleichwertig.
+- Lies zuerst das Issue und die maßgeblichen Regeln, prüfe die Machbarkeit und
+  gib den verbindlich formatierten Plan aus.
+- Bei `machbar` oder `bedingt machbar` beginne unmittelbar nach dem Plan mit
+  der Umsetzung. Warte nicht auf eine weitere Freigabe und führe die Arbeit im
+  selben Auftrag bis zum Pull Request fort.
+- Bei `bedingt machbar` setze alles sicher und innerhalb der vorhandenen
+  Befugnisse Umsetzbare um. Dokumentiere verbleibende Bedingungen im Pull
+  Request. Verhindert eine Bedingung jede sinnvolle oder sichere Umsetzung,
+  lautet die Einstufung `nicht machbar`.
+- Bei `nicht machbar` keine Dateien, Branches, Commits oder Pull Requests
+  erstellen und keine externe Wirkung auslösen. Nenne den konkreten Blocker und
+  stoppe.
+- `@codex nur planen` startet ausschließlich Planung und Machbarkeitsprüfung.
+  Danach stoppen und auf `@codex OK, umsetzen.` warten.
+- `@codex OK, umsetzen.` gibt nur den unmittelbar davor mit
+  `@codex nur planen` erzeugten Plan frei. Die Freigabe gilt nur für den
+  unveränderten Issue-Umfang.
+- Wesentliche Abweichungen vom ausgegebenen Plan oder Issue-Umfang erfordern
+  einen neuen Plan. Bei sicherheitsrelevanten oder nicht rückholbaren
+  Abweichungen muss Codex stoppen.
+- `@codex Prüfe die Umsetzung.` ist ein reiner Prüfauftrag und verändert
+  nichts.
 - Ein von GitHub für einen bestehenden Pull Request automatisch gestartetes
-  Codex-Review gilt ebenfalls als reiner Prüfauftrag. Es darf Diff, Regeln und
-  Prüfergebnisse untersuchen und Findings veröffentlichen, aber keine Dateien,
-  Branches oder Commits verändern und nicht mergen.
-
+  Codex-Review ist ebenfalls rein lesend. Es darf Findings veröffentlichen,
+  aber keine Dateien, Branches oder Commits verändern und nicht mergen.
 ## Verbindliches Planformat
 
 Der Plan muss ohne Einleitung und ausschließlich in diesem kompakten Format
@@ -49,21 +66,41 @@ ausgegeben werden:
   Nicht-Ziele, betroffene Bereiche und Änderungen, Verifikation sowie Risiken
   oder Blocker ab.
 - Alltagssprache verwenden. Technische Bezeichner nur nennen, wenn sie für die
-  Freigabeentscheidung erforderlich sind.
-- Keine Tabellen, Codeblöcke, Befehlslisten, Dateiaufzählungen, Begründungsblöcke
-  oder Wiederholungen aus dem Issue ausgeben.
-- Bei `machbar` oder `bedingt machbar` lautet die letzte Zeile nach der
-  Liste exakt: `Warte auf @codex OK, umsetzen.`
+  Einordnung erforderlich sind.
+- Keine Tabellen, Codeblöcke, Befehlslisten, Dateiaufzählungen,
+  Begründungsblöcke oder Wiederholungen aus dem Issue ausgeben.
+- Beim vollständigen `@codex`-Auftrag lautet die letzte Zeile bei `machbar`
+  exakt: `Die Umsetzung beginnt jetzt.`
+- Beim vollständigen `@codex`-Auftrag lautet die letzte Zeile bei
+  `bedingt machbar` exakt:
+  `Die Umsetzung beginnt jetzt; offene Bedingungen werden im Pull Request dokumentiert.`
+- Beim Auftrag `@codex nur planen` lautet die letzte Zeile bei `machbar`
+  oder `bedingt machbar` exakt: `Warte auf @codex OK, umsetzen.`
 - Bei `nicht machbar` lautet die letzte Zeile exakt:
   `Nicht umsetzbar: Blocker zuerst klären.`
-- Nach der jeweiligen letzten Zeile keine weiteren Inhalte ausgeben.
-
-## Umsetzung und Review
+- Nach der jeweiligen letzten Zeile keine weiteren Planinhalte ausgeben.
+## Umsetzung, Pull Request und Review
 
 - Arbeite nie direkt auf `main`, sondern auf einem eigenen Branch.
-- Halte Änderungen minimal und auf das freigegebene Issue begrenzt. Vorhandene
-  Architektur-, Sicherheits- und Repository-Regeln bleiben maßgeblich.
+- Halte Änderungen minimal und auf das Issue begrenzt. Vorhandene Architektur-,
+  Sicherheits- und Repository-Regeln bleiben maßgeblich.
 - Führe die vorhandenen passenden Prüfungen aus und dokumentiere Ergebnisse und
   verbleibende Risiken wahrheitsgemäß.
-- Erstelle einen Entwurfs-Pull-Request, verknüpfe ihn mit dem Issue und fordere
-  Codex-Review an. Kein Auto-Merge; der Repository-Owner merged manuell.
+- Bei `machbar` oder `bedingt machbar` endet der Auftrag erst, nachdem ein
+  normaler, zur Prüfung bereiter Pull Request erstellt wurde. Keinen
+  Entwurfs-Pull-Request erstellen.
+- Verknüpfe den Pull Request mit `Closes #<Issue-Nummer>`, damit er im Issue
+  sichtbar ist und das Issue erst beim Merge geschlossen wird.
+- Beginne die Pull-Request-Beschreibung mit `## Zusammenfassung` und erkläre
+  Ergebnis, Nutzen und verbleibende Bedingungen kurz in Alltagssprache.
+  Technische Angaben folgen bei Bedarf unter `## Technische Einzelheiten`.
+- Nenne im abschließenden Issue- oder Task-Kommentar den Pull-Request-Link und
+  den tatsächlichen Prüfstatus.
+- Kann die Codex-Oberfläche technisch keinen Pull Request erstellen, den Auftrag
+  nicht als abgeschlossen melden. Nenne stattdessen den genauen Plattformblocker
+  und den vorhandenen Branch oder Änderungsstand.
+- Der zur Prüfung geöffnete Pull Request soll CI und das aktivierte automatische
+  Codex-Review auslösen. Review-Regeln ersetzen keine Tests, Branch-Schutzregeln
+  oder erforderlichen Freigaben.
+- Kein Auto-Merge und kein selbstständiger Merge. Der Repository-Owner merged
+  ausschließlich manuell.
