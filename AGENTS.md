@@ -109,11 +109,15 @@ ausgegeben werden:
   Sicherheits- und Repository-Regeln bleiben maßgeblich.
 - Führe die vorhandenen passenden Prüfungen aus und dokumentiere Ergebnisse und
   verbleibende Risiken wahrheitsgemäß.
-- Bei `machbar` oder `bedingt machbar` endet der Auftrag erst, nachdem ein
-  Pull Request erstellt wurde. Ohne speziellere Repository- oder Skill-Vorgabe
-  muss er normal und zur Prüfung bereit sein. Verlangt ein maßgeblicher Ablauf
-  ausdrücklich einen Entwurfs-Pull-Request, hat diese strengere Vorgabe Vorrang.
-  Die Pull-Request-Erstellung niemals als manuellen Schritt offenlassen.
+- Bei einem vollständigen `@codex`-Auftrag des Repository-Owners oder einer
+  vom Repository-Owner mit `@codex OK, umsetzen.` freigegebenen Umsetzung
+  endet ein als `machbar` oder `bedingt machbar` eingestufter Auftrag erst,
+  nachdem ein Pull Request erstellt wurde. Für reine Planung und Nicht-Owner-
+  Aufträge gilt diese Pull-Request-Pflicht nicht.
+- Ohne speziellere Repository- oder Skill-Vorgabe muss der Pull Request normal
+  und zur Prüfung bereit sein. Verlangt ein maßgeblicher Ablauf ausdrücklich
+  einen Entwurfs-Pull-Request, hat diese strengere Vorgabe Vorrang. Die
+  Pull-Request-Erstellung niemals als manuellen Schritt offenlassen.
 - Verknüpfe den Pull Request mit `Closes #<Issue-Nummer>`, damit er im Issue
   sichtbar ist und das Issue erst beim Merge geschlossen wird.
 - Beginne die Pull-Request-Beschreibung mit `## Zusammenfassung` und erkläre
