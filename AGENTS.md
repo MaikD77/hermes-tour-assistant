@@ -42,6 +42,8 @@ Produktivdaten dürfen nicht für Entwicklung oder Tests verwendet werden.
 - `@codex OK, umsetzen.` gibt nur den unmittelbar davor mit
   `@codex nur planen` erzeugten Plan frei. Die Freigabe gilt nur für den
   unveränderten Issue-Umfang.
+- Ein als `nicht machbar` eingestufter Plan kann niemals freigegeben werden.
+  Nach Klärung der Blocker muss ein neuer Plan erzeugt werden.
 - Wesentliche Abweichungen vom ausgegebenen Plan oder Issue-Umfang erfordern
   einen neuen Plan. Bei sicherheitsrelevanten oder nicht rückholbaren
   Abweichungen muss Codex stoppen.
