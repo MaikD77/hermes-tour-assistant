@@ -22,9 +22,12 @@ Produktivdaten dürfen nicht für Entwicklung oder Tests verwendet werden.
 
 ## Planungs- und Ausführungsgate
 
-- Ein Kommentar, der nach Entfernen umgebender Leerzeichen ausschließlich
-  `@codex` enthält, startet den vollständigen Arbeitsablauf; Groß- und
-  Kleinschreibung der Erwähnung sind gleichwertig.
+- Ein Kommentar des Repository-Owners, der nach Entfernen umgebender
+  Leerzeichen ausschließlich `@codex` enthält, startet den vollständigen
+  Arbeitsablauf; Groß- und Kleinschreibung der Erwähnung sind gleichwertig.
+- Derselbe Kommentar einer anderen Person darf nur Planung und
+  Machbarkeitsprüfung auslösen. Danach ohne Änderungen stoppen und darauf
+  hinweisen, dass nur der Repository-Owner die Umsetzung starten darf.
 - Lies zuerst das Issue und die maßgeblichen Regeln, prüfe die Machbarkeit und
   gib den verbindlich formatierten Plan aus.
 - Bei `machbar` oder `bedingt machbar` beginne unmittelbar nach dem Plan mit
@@ -39,8 +42,9 @@ Produktivdaten dürfen nicht für Entwicklung oder Tests verwendet werden.
   stoppe.
 - `@codex nur planen` startet ausschließlich Planung und Machbarkeitsprüfung.
   Danach stoppen und auf `@codex OK, umsetzen.` warten.
-- `@codex OK, umsetzen.` gibt nur den unmittelbar davor mit
-  `@codex nur planen` erzeugten Plan frei. Die Freigabe gilt nur für den
+- Nur `@codex OK, umsetzen.` vom Repository-Owner gibt den
+  unmittelbar davor mit `@codex nur planen` erzeugten Plan frei. Kommentare
+  anderer Personen sind keine Freigabe. Die Freigabe gilt nur für den
   unveränderten Issue-Umfang.
 - Ein als `nicht machbar` eingestufter Plan kann niemals freigegeben werden.
   Nach Klärung der Blocker muss ein neuer Plan erzeugt werden.
